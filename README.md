@@ -49,6 +49,22 @@ I also build personal and academic projects in web and game development understa
 
 ---
 
+### Projetos / Projects
+
+Os dados dos projetos abaixo são fictícios, feitos para demonstração. Each project has screenshots and a README explaining the decisions behind it.
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [shoploop-vulnerable-lab](https://github.com/Thiagomagalhaeslucio/shoploop-vulnerable-lab) | Loja deliberadamente vulnerável com 25 falhas reproduzíveis (OWASP Top 10, API, SSRF, SSTI, race condition), gabarito e testes que reproduzem cada exploit | Python, Flask, Docker |
+| [studio-ops-suite](https://github.com/Thiagomagalhaeslucio/studio-ops-suite) | Sistema de gestão para agência de conteúdo: clientes, kanban e calendário, fila de edição, captações e auditoria | Django REST, React, PostgreSQL |
+| [envelope-budget](https://github.com/Thiagomagalhaeslucio/envelope-budget) | Finanças pessoais por envelopes: diz quanto dá para gastar hoje | TypeScript, Fastify, Postgres |
+| [cerebro-site-demo](https://github.com/Thiagomagalhaeslucio/cerebro-site-demo) | Painel local que lê um vault do Obsidian (agenda, kanban, finanças, estudos) | Node.js |
+| [pc-advisor-demo](https://github.com/Thiagomagalhaeslucio/pc-advisor-demo) | Lê o hardware do PC e recomenda upgrades, dizendo o que mais precisa trocar junto | Python, FastAPI, Three.js |
+| [glow-up-pwa](https://github.com/Thiagomagalhaeslucio/glow-up-pwa) | PWA de treino, rotina e compras, offline, com sincronização | JavaScript puro |
+| [arena-survival](https://github.com/Thiagomagalhaeslucio/arena-survival) | Jogo de sobrevivência arcade para Roblox (apresentação do projeto) | Luau, Rojo |
+
+---
+
 ### GitHub
 
 <div align="center">
